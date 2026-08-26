@@ -1,0 +1,38 @@
+---
+// src/pages/404.astro
+//
+// Astro automatically generates dist/404.html from this file during build.
+// GitHub Pages serves this file for any path it can't resolve.
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="404 — Page Not Found">
+  <main class="not-found">
+    <h1>404</h1>
+    <p>The page you're looking for doesn't exist.</p>
+    <a class="button" href={import.meta.env.BASE_URL}>Go home</a>
+  </main>
+</Layout>
+
+<style>
+  .not-found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+    color: rgba(0, 0, 0, 0.6);
+  }
+</style>

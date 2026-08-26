@@ -1,0 +1,30 @@
+@use "../abstracts" as *;
+
+.site-header {
+  @include flex-center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+  nav {
+    display: flex;
+    gap: 1rem;
+  }
+
+  a {
+    color: $color-accent;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.site-footer {
+  @include flex-center;
+  padding: 2rem;
+  margin-top: auto;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  color: rgba(0, 0, 0, 0.5);
+  font-size: 0.875rem;
+}
